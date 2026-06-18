@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Agro Sustentável</title>
+
+<style>
+
+:root{
+    --ciano:#00cfd5;
+    --verde:#40e0b0;
+    --fundo:#f5fffd;
+    --texto:#1f2937;
+    --card:#ffffff;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:var(--fundo);
+    color:var(--texto);
+    line-height:1.7;
+    transition:0.4s;
+}
+
+/* CABEÇALHO */
+
+header{
+    background:linear-gradient(135deg,var(--ciano),var(--verde));
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+}
+
+header h1{
+    font-size:3rem;
+}
+
+header p{
+    margin-top:15px;
+    font-size:1.2rem;
+}
+
+/* MENU */
+
+nav{
+    background:#008b8b;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    padding:15px 20px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    background:rgba(255,255,255,0.2);
+}
+
+/* ACESSIBILIDADE */
+
+.acessibilidade{
+    position:fixed;
+    top:15px;
+    right:15px;
+    display:flex;
+    flex-direction:column;
+    gap:8px;
+    z-index:1000;
+}
+
+.acessibilidade button{
+    border:none;
+    cursor:pointer;
+    padding:10px;
+    border-radius:8px;
+    background:#008b8b;
+    color:white;
+    font-weight:bold;
+}
+
+.acessibilidade button:hover{
+    opacity:0.9;
+}
+
+/* CONTEÚDO */
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    padding:40px 0;
+}
+
+.card{
+    background:var(--card);
+    margin:25px 0;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 4px 15px rgba(0,0,0,0.1);
+}
+
+.card img{
+    width:100%;
+    height:350px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:25px;
+}
+
+h2{
+    color:#008b8b;
+    margin-bottom:15px;
+}
+
+ul{
+    margin-left:20px;
+}
+
+footer{
+    background:#006d6d;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+/* MODO ESCURO */
+
+.dark{
+    --fundo:#121212;
+    --texto:#f1f1f1;
+    --card:#1f1f1f;
+}
+
+/* DALTONISMO */
+
+.daltonismo{
+    filter: contrast(140%);
+}
+
+.daltonismo header{
+    background:#003b46;
+}
+
+.daltonismo nav{
+    background:#000;
+}
+
+.daltonismo h2{
+    color:#000;
+}
+
+.dark.daltonismo h2{
+    color:#fff;
+}
+
+/* RESPONSIVO */
+
+@media(max-width:768px){
+
+header h1{
+    font-size:2rem;
+}
+
+.card img{
+    height:220px;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<div class="acessibilidade">
+    <button onclick="aumentarFonte()">A+</button>
+    <button onclick="diminuirFonte()">A-</button>
+    <button onclick="alternarTema()">🌙/☀️</button>
+    <button onclick="modoDaltonismo()">♿ Daltonismo</button>
+</div>
+
+<header>
+    <h1>🌱 Agro Sustentável</h1>
+    <p>Produzir hoje sem comprometer o amanhã.</p>
+</header>
+
+<nav>
+    <a href="#sobre">Sobre</a>
+    <a href="#beneficios">Benefícios</a>
+    <a href="#tecnologia">Tecnologia</a>
+    <a href="#ambiente">Meio Ambiente</a>
+</nav>
+
+<div class="container">
+
+<section id="sobre" class="card">
+
+<img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=1200&q=80" alt="Plantação sustentável">
+
+<div class="card-content">
+
+<h2>O que é Agro Sustentável?</h2>
+
+<p>
+O agro sustentável busca equilibrar produção agrícola,
+crescimento econômico e preservação ambiental.
+Seu objetivo é produzir alimentos de qualidade,
+utilizando os recursos naturais de forma responsável.
+</p>
+
+</div>
+</section>
+
+<section id="beneficios" class="card">
+
+<img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=1200&q=80" alt="Agricultura sustentável">
+
+<div class="card-content">
+
+<h2>Benefícios do Agro Sustentável</h2>
+
+<ul>
+<li>Redução do desperdício de água.</li>
+<li>Proteção da biodiversidade.</li>
+<li>Melhoria da qualidade do solo.</li>
+<li>Produção de alimentos mais saudáveis.</li>
+<li>Menor emissão de gases poluentes.</li>
+<li>Preservação das futuras gerações.</li>
+</ul>
+
+</div>
+</section>
+
+<section id="tecnologia" class="card">
+
+<img src="https://images.unsplash.com/photo-1523741543316-beb7fc7023d8?auto=format&fit=crop&w=1200&q=80" alt="Tecnologia no campo">
+
+<div class="card-content">
+
+<h2>Tecnologia e Sustentabilidade</h2>
+
+<p>
+A tecnologia é uma grande aliada do campo. Sensores,
+drones, inteligência artificial e sistemas de irrigação
+inteligentes ajudam a aumentar a produtividade e reduzir
+o desperdício de recursos naturais.
+</p>
+
+</div>
+</section>
+
+<section id="ambiente" class="card">
+
+<img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=80" alt="Floresta preservada">
+
+<div class="card-content">
+
+<h2>Conscientização Ambiental</h2>
+
+<p>
+Cada árvore preservada, cada litro de água economizado
+e cada prática sustentável adotada faz diferença para
+o planeta.
+</p>
+
+<p>
+O cuidado com o meio ambiente é uma responsabilidade
+coletiva. Ao apoiar práticas agrícolas sustentáveis,
+estamos contribuindo para a conservação da natureza,
+a redução da poluição e a produção consciente de alimentos.
+</p>
+
+<p>
+🌎 <strong>Pequenas ações geram grandes mudanças.</strong>
+Preserve os recursos naturais, valorize produtores
+responsáveis e incentive a sustentabilidade.
+</p>
+
+</div>
+</section>
+
+</div>
+
+<footer>
+<p>🌱 Agro Sustentável | Construindo um futuro mais verde e consciente</p>
+</footer>
+
+<script>
+
+let tamanhoFonte = 100;
+
+function aumentarFonte(){
+    tamanhoFonte += 10;
+    document.body.style.fontSize = tamanhoFonte + "%";
+}
+
+function diminuirFonte(){
+    if(tamanhoFonte > 80){
+        tamanhoFonte -= 10;
+        document.body.style.fontSize = tamanhoFonte + "%";
+    }
+}
+
+function alternarTema(){
+    document.body.classList.toggle("dark");
+}
+
+function modoDaltonismo(){
+    document.body.classList.toggle("daltonismo");
+}
+
+</script>
+
+</body>
+</html>
